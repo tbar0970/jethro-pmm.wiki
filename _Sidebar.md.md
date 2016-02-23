@@ -1,3 +1,3 @@
-[[Home]]
-Tips & Tricks
-* [[Mailto links]]  
+[[Home]]  
+Tips & Tricks  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Mailto links]]  
