@@ -1,2 +1,2 @@
-Welcome to the jethro-pmm wiki!
+Welcome to the Jethro-PMM Community Wiki.
 
