@@ -1,0 +1,2 @@
+<a href="http://easyjethro.com.au/" target="_blank">[[http://easyjethro.com.au/wp-content/uploads/2013/11/JethroLogo.png|alt=Jethro]]</a>  
+_Jethro PMM Wiki_ -- See also [Jethro Docs](http://easyjethro.com.au/support/) | [Readme Doc](https://github.com/tbar0970/jethro-pmm#readme)
