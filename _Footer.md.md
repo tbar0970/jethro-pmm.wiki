@@ -1,2 +1,2 @@
 <a href="https://github.com/tbar0970/jethro-pmm" target="_blank">[[https://sites.google.com/a/stmarksfh.org/www1/Jethro-pmm01.png|alt=Jethro-PMM]]</a>&nbsp;&nbsp;&nbsp;<a href="http://easyjethro.com.au/" target="_blank">[[http://easyjethro.com.au/wp-content/uploads/2013/11/JethroLogo.png|alt=Jethro]]</a>  
-_Jethro Community Wiki_ -- See also <a href="https://github.com/tbar0970/jethro-pmm#readme" target="_blank">Jethro-PMM Readme Doc</a> | <a href="http://easyjethro.com.au/support/" target="_blank">EasyJethro Docs</a>
+_Jethro Community Wiki_ -- See also <a href="https://github.com/tbar0970/jethro-pmm#readme" target="_blank">Jethro-PMM Readme Doc</a> | <a href="http://easyjethro.com.au/support/" target="_blank">EasyJethro Help Docs</a>
