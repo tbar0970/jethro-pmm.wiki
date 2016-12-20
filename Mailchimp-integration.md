@@ -23,7 +23,7 @@ Unsubscribes are not sent back to Jethro.
     * AGEBRACKET
     * GENDER
     * STATUS
-    -- UN-TICK the "visible" checkbox for each of these vars.
+4.  UN-TICK the "visible" checkbox for each of these vars.
 4.  Get the mailchimp **list ID** (Edit list > Settings > list name and defaults) eg 060741da80
 5.  Run the mailchimp script directly at first:
 ```php /path/to/jethro/scripts/mailchimp_sync.php <ReportID> <APIKey> <ListID>```
