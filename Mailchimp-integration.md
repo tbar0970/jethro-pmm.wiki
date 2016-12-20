@@ -18,7 +18,8 @@ Unsubscribes are not sent back to Jethro.
 1. Save a report in Jethro and note its **Report ID** (eg 3).
 1.  Generate an **API key** in mailchimp [https://us12.admin.mailchimp.com/account/api/](https://us12.admin.mailchimp.com/account/api/) eg 0dc19c9bb57d21294e5b23713588d641-us12
 2.  Create a new list in mailchimp [https://us12.admin.mailchimp.com/lists/](https://us12.admin.mailchimp.com/lists/)  (You can use an existing list, but beware that any subscribers not found in the Jethro report will be deleted)
-3.  Add four merge vars to the list, each of type text: (Edit list > Settings > List fields and merge tags)
+3.  Add four merge vars to the list, each of type text (Edit list > Settings > List fields and merge tags)
+4.  Set each var's "Field Label" AND "merge tag" to the following:
     * CONG
     * AGEBRACKET
     * GENDER
