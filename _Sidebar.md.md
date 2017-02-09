@@ -1,3 +1,1 @@
-[[Home]]  
-Tips & Tricks  
-&nbsp;&nbsp;&nbsp;&nbsp;[[Mailto links]]  
+See the pages list above
