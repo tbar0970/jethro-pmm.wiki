@@ -13,7 +13,7 @@ Unsubscribes are not sent back to Jethro.
 3. A mailchimp account (they're free)
 
 # Server-level Setup (by a server admin)
-If you're an Easy Jethro customer, this has already been done for you.
+*If you're an Easy Jethro customer, this has already been done for you.*
 Find the full path for your Jethro mailchimp_sync.php file
 Add a cron entry to run it nightly
 ```0 1 * * * php /path/to/jethro/scripts/mailchimp_sync.php```
@@ -35,3 +35,6 @@ Add a cron entry to run it nightly
 1. Go to Persons > Reports and create or edit a report with the criteria for people who should be on the mailchimp list.
 1. When saving the report parameters, right down the bottom there is a "Mailchimp List ID" field. Paste in here the List ID you got from mailchimp.
 1. Wait (overnight) for the sync script to run (or if you have access, run it manually)
+
+#Warning
+Once Jethro has synced to your Mailchimp list, *DO NOT* make any manual changes to the list other than to mark addresses as subscribed/unsubscribed. If you *delete* a contact from your Jethro list, it will lead to problems - Jethro will try to re-add the address but Mailchimp won't allow it.
