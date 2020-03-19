@@ -35,6 +35,7 @@ Add a cron entry to run it nightly
 1. Go to Persons > Reports and create or edit a report with the criteria for people who should be on the mailchimp list.
 1. When saving the report parameters, right down the bottom there is a "Mailchimp List ID" field. Paste in here the List ID you got from mailchimp.
 1. Wait (overnight) for the sync script to run (or if you have access, run it manually)
+1. Once the sync has run, you can go to the Persons > Reports page and click the "send campaign" link next to the relevant report. This way you can compose a basic email in Jethro and have it sent out via Mailchimp.  Alternatively you can log in to Mailchimp and compose are more complex mailout.
 
 # Warning
 Once Jethro has synced to your Mailchimp list, *DO NOT* make any manual changes to the list other than to mark addresses as subscribed/unsubscribed. If you *delete* a contact from your Jethro list, it will lead to problems - Jethro will try to re-add the address but Mailchimp won't allow it.
